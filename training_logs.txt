@@ -1,0 +1,60 @@
+train1:
+
+Epoch 1, Loss: 46.1542, Val Acc: 27.87%
+💾 Best model saved!
+Epoch 2, Loss: 34.2775, Val Acc: 41.80%
+💾 Best model saved!
+Epoch 3, Loss: 27.2244, Val Acc: 47.54%
+💾 Best model saved!
+Epoch 4, Loss: 23.6883, Val Acc: 50.00%
+💾 Best model saved!
+Epoch 5, Loss: 21.6392, Val Acc: 47.54%
+Epoch 6, Loss: 18.9160, Val Acc: 47.54%
+Epoch 7, Loss: 18.3423, Val Acc: 54.10%
+💾 Best model saved!
+Epoch 8, Loss: 14.4303, Val Acc: 48.36%
+Epoch 9, Loss: 14.7792, Val Acc: 47.54%
+Epoch 10, Loss: 9.3779, Val Acc: 40.98%
+
+train2
+
+Epoch 1, Loss: 5.8973, Val Acc: 53.28%
+Epoch 2, Loss: 3.3018, Val Acc: 56.56%
+💾 Best model saved!
+Epoch 3, Loss: 1.9266, Val Acc: 55.74%
+
+train3
+
+🔄 Loading existing weights...
+✅ Loaded previous model
+Epoch 1, Loss: 1.4526, Val Acc: 57.38%
+💾 Best model updated!
+Epoch 2, Loss: 3.6928, Val Acc: 55.74%
+Epoch 3, Loss: 6.5213, Val Acc: 52.46%
+Epoch 4, Loss: 3.7947, Val Acc: 55.74%
+Epoch 5, Loss: 2.3951, Val Acc: 58.20%
+💾 Best model updated!
+Epoch 6, Loss: 4.2727, Val Acc: 60.66%
+💾 Best model updated!
+Epoch 7, Loss: 1.8294, Val Acc: 58.20%
+Epoch 8, Loss: 2.6015, Val Acc: 54.92%
+Epoch 9, Loss: 1.0007, Val Acc: 53.28%
+Epoch 10, Loss: 2.6285, Val Acc: 54.92%
+
+train4
+
+🔄 Loading existing weights...
+✅ Loaded previous model
+Epoch 1, Loss: 45.9170, Val Acc: 71.31%
+💾 Best model updated!
+Epoch 2, Loss: 34.0986, Val Acc: 65.57%
+Epoch 3, Loss: 25.7344, Val Acc: 68.85%
+Epoch 4, Loss: 24.6506, Val Acc: 70.49%
+Epoch 5, Loss: 20.3211, Val Acc: 65.57%
+Epoch 6, Loss: 18.5894, Val Acc: 66.39%
+Epoch 7, Loss: 16.9941, Val Acc: 67.21%
+Epoch 8, Loss: 17.9980, Val Acc: 77.05%
+💾 Best model updated!
+Epoch 9, Loss: 15.0381, Val Acc: 63.11%
+Epoch 10, Loss: 15.2768, Val Acc: 68.03%
+
